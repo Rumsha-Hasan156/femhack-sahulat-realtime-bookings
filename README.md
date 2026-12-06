@@ -92,7 +92,4 @@ EventBridge (1m) ──► lambda_bookings_ingest ──► S3 (raw/bookings/YYY
 - **Lambda Concurrency & DLQ:** Loader Lambda uses Reserved Concurrency = `1` to prevent staging table contention, with `bookings-dlq.fifo` isolating poison messages after 3 retries.
 - **Teardown:** EventBridge schedules disabled post-evaluation.
 
----
 
-## AI Assistance Declaration
-In accordance with FemHack 2026 rules, AI coding assistance (Google Gemini / Antigravity) was used to help structure AWS Lambda boilerplate, Snowflake SQL DDL/MERGE queries, Power BI DAX measures, and documentation. All pipeline components were deployed, debugged, tested live on AWS and Snowflake, and verified by the author.
