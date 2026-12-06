@@ -1,0 +1,9 @@
+keys/
+layer_build/
+*.zip
+*.p8
+*.pem
+*.pub
+.env
+__pycache__/
+

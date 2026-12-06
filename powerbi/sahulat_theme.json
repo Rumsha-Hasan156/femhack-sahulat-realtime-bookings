@@ -1,0 +1,44 @@
+{
+  "name": "Sahulat Emerald & Navy Theme",
+  "dataColors": [
+    "#0F766E",
+    "#1E3A5F",
+    "#F59E0B",
+    "#E11D48",
+    "#10B981",
+    "#3B82F6",
+    "#64748B"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#0F766E",
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#E11D48",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontSize": 13,
+            "bold": true
+          }
+        ]
+      }
+    }
+  }
+}
